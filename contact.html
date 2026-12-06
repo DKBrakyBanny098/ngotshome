@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="shortcut icon" href="./img/favicon.svg" type="image/x-icon">
+    <title>Keo's Home</title>
+    <link rel="stylesheet" href="./style/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sniglet&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="navig_menu">
+        <table width="100%">
+            <tr>
+                <td class="web_icon" >
+                    <a href="#">
+                            <img width="125px" src="./img/ngothome.svg" alt="Web Icon">
+                    </a>
+                </td>
+                <td class="navig_menu_item">
+                    <a href="./index.html">
+                        <img class="nav_button" width="75px" src="./img/Home.png" alt="Web Icon">
+                    </a>
+                    
+                </td>
+                <td class="navig_menu_item">
+                    <a href="./product.html">
+                        <img class="nav_button" width="115px" src="./img/Product.png" alt="Web Icon">
+                    </a>
+                    
+                </td>
+                <td class="navig_menu_item">
+                    <a href="./contact.html">
+                        <img class="nav_button" width="110px" src="./img/Contact.png" alt="Web Icon">
+                    </a>
+                    
+                </td>
+            </tr>
+        </table>
+    </div>
+    <div id="container">
+    <div class="content">
+        <h1 style="padding-left: 36px;">
+            Contact <u style="color: #ff0c0c;">Us!</u>
+        </h1>
+
+        <form id="contact_form" class="contact_form">
+            <label for="product_select">Sản phẩm muốn mua</label>
+            <select id="product_select" name="product" required>
+                <option value="" disabled selected>-- Chọn sản phẩm --</option>
+            </select>
+
+            <label for="email">Your email</label>
+            <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+
+            <label for="phone">Số điện thoại</label>
+            <input type="tel" id="phone" name="phone" placeholder="0123 456 789"
+                   pattern="[0-9+\s]{9,15}" required>
+
+            <label for="note">Ghi chú</label>
+            <textarea id="note" name="note" rows="5" placeholder="Nhập ghi chú của bạn..."></textarea>
+
+            <button type="submit" class="contact_submit">Gửi</button>
+            <p id="form_message" class="form_message"></p>
+        </form>
+    </div>
+</div>
+
+<script src="./script/contact.js"></script>
+    
+</body>
+</html>
