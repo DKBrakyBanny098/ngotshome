@@ -1,0 +1,33 @@
+
+[
+    {
+        "name": "Áo Ngọt Crack",
+        "price": 120000,
+        "image": "aongotcrackimg.png"
+    },
+    {
+        "name": "Áo Cái Thứ Hai",
+        "price": 200000,
+        "image": "aocaithuhaiimg.png"
+    },
+    {
+        "name": "Cái Đầu Tiên",
+        "price": 250000,
+        "image": "caithunhat.png"
+    },
+    {
+        "name": "Cái Thứ Hai",
+        "price": 250000,
+        "image": "caithuhai.png"
+    },
+    {
+        "name": "Album Gieo",
+        "price": 390000,
+        "image": "gieoalbum.png"
+    },
+    {
+        "name": "Áo Ngbth'ng",
+        "price": 150000,
+        "image": "ngbthngao.png"
+    }
+]

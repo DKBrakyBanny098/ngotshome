@@ -1,0 +1,124 @@
+body {
+    background-image: url('../img/ngbthng_bg.png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    min-height: 100vh;
+    font-family: "Sniglet";
+}
+.navig_menu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding-top: 10px;
+    box-sizing: border-box;
+    padding-left: 2%;
+    border-bottom: 5px solid #ff0c0c;
+    width: 100%;
+    background-color: rgba(255, 255, 255);
+    display: flex;
+    align-items: center;
+    z-index: 9999;
+    justify-content: space-between;
+}
+.web_icon {
+    width: 85%;
+}
+.navig_menu_item {
+    width: 5%;
+    color: #ff0c0c;
+    padding-right: 10px;
+    padding-left: 10px;
+}
+#container {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    padding-top: 10%;
+}
+.nav_button {
+    cursor: pointer;
+}
+.nav_button:hover {
+    border-bottom: 2.5px solid #ff0c0c;
+}
+.content {
+    background-color: aliceblue;
+    border: 5px solid #ff0c0c;
+    border-radius: 15px;
+    width: 80%;
+    margin: 0 auto;
+}
+
+.product_display {
+    width: 60%;
+    margin: 0 auto;
+    text-align: center;
+    border: 3px solid #ff0c0c;
+    border-radius: 15px;
+}
+.product_display:hover {
+    background-color: #ffe2e2;
+}
+.product_display_img {
+    width: 100%;
+    border-radius: 15px;
+}
+.product_display_name {
+    color: #ff0c0c;
+}
+.product_display_price {
+    color: rgb(28, 138, 0);
+}
+.contact_form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 10px 36px 30px;
+}
+.contact_form label {
+    color: #ff0c0c;
+    font-weight: bold;
+    margin-top: 10px;
+}
+.contact_form select,
+.contact_form input,
+.contact_form textarea {
+    font-family: "Sniglet";
+    font-size: 16px;
+    padding: 10px 12px;
+    border: 3px solid #ff0c0c;
+    border-radius: 10px;
+    background-color: #fff;
+    outline: none;
+    box-sizing: border-box;
+    width: 100%;
+}
+.contact_form select:focus,
+.contact_form input:focus,
+.contact_form textarea:focus {
+    background-color: #ffe2e2;
+}
+.contact_form textarea {
+    resize: vertical;
+}
+.contact_submit {
+    font-family: "Sniglet";
+    font-size: 18px;
+    margin-top: 20px;
+    padding: 12px;
+    color: #fff;
+    background-color: #ff0c0c;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+.contact_submit:hover {
+    background-color: #c40000;
+}
+.form_message {
+    text-align: center;
+    color: rgb(28, 138, 0);
+    min-height: 1em;
+}
